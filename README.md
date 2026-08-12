@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá! Eu sou o Thierry 👋
 
-<!--
-**ThierryAlves-Dev/ThierryAlves-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas | 4º semestre
+💻 Focado em desenvolvimento Backend
+☕ Estudando Java
+🗄️ Estudando SQL e Banco de Dados
+🚀 Em busca da minha primeira oportunidade como desenvolvedor
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* SQL
+* Git
+* GitHub
+* Programação Orientada a Objetos
+
+## 📚 Atualmente estudando
+
+* Desenvolvimento Backend
+* APIs REST
+* Spring Boot
+
+## 📂 Projetos
+
+Em breve, novos projetos serão adicionados ao meu GitHub.
+
+## 📫 Contato
+
+* 📧 E-mail: [thierryalves.dev@gmail.com](mailto:seu-email@gmail.com)
+* 💼 LinkedIn: [Thierry Alves](https://www.linkedin.com/in/thierry-alves-9819403a0/)
